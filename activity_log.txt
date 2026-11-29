@@ -4792,3 +4792,4 @@
 [2026-11-29 08:50:19 UTC] (735b62ba) perf: compress background assets
 [2026-11-29 09:52:05 UTC] (2b1bdfa7) chore: sync lockfile
 [2026-11-29 09:52:05 UTC] (3d28fdab) feat: add hover animation effects
+[2026-11-29 09:52:05 UTC] (6707348c) perf: defer non-critical scripts
