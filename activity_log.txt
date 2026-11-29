@@ -4788,3 +4788,4 @@
 [2026-11-29 03:31:59 UTC] (a11c9fa6) fix: patch overflow on small screens
 [2026-11-29 07:05:55 UTC] (59d6f5cb) fix: fix image aspect ratio on Safari
 [2026-11-29 07:58:13 UTC] (d1165620) refactor: reduce component nesting
+[2026-11-29 08:50:19 UTC] (bc1edb70) perf: optimize image loading strategy
