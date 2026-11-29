@@ -4802,3 +4802,4 @@
 [2026-11-29 13:47:41 UTC] (90b96f0e) perf: optimize image loading strategy
 [2026-11-29 14:29:10 UTC] (d48bbd98) perf: preload critical fonts
 [2026-11-29 14:29:10 UTC] (a97e1ef7) chore: reorganize folder structure
+[2026-11-29 15:27:20 UTC] (ff6f9b86) style: apply consistent naming convention
