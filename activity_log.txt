@@ -4781,3 +4781,4 @@
 [2026-11-29 01:12:03 UTC] (1827009f) docs: improve changelog entries
 [2026-11-29 01:41:06 UTC] (09ac5bee) feat: add smooth scroll behavior
 [2026-11-29 01:41:06 UTC] (ed401efa) style: clean up unused class names
+[2026-11-29 02:34:54 UTC] (40c8350d) refactor: extract reusable utility
