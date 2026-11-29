@@ -4801,3 +4801,4 @@
 [2026-11-29 13:47:41 UTC] (2261ad8d) chore: update .gitignore entries
 [2026-11-29 13:47:41 UTC] (90b96f0e) perf: optimize image loading strategy
 [2026-11-29 14:29:10 UTC] (d48bbd98) perf: preload critical fonts
+[2026-11-29 14:29:10 UTC] (a97e1ef7) chore: reorganize folder structure
