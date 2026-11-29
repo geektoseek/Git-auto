@@ -4784,3 +4784,4 @@
 [2026-11-29 02:34:54 UTC] (40c8350d) refactor: extract reusable utility
 [2026-11-29 03:03:03 UTC] (9e6d45d9) perf: cache static asset headers
 [2026-11-29 03:03:03 UTC] (36e54f77) style: adjust line breaks in components
+[2026-11-29 03:31:59 UTC] (0eccb3aa) perf: defer non-critical scripts
