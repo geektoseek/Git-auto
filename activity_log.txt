@@ -4793,3 +4793,4 @@
 [2026-11-29 09:52:05 UTC] (2b1bdfa7) chore: sync lockfile
 [2026-11-29 09:52:05 UTC] (3d28fdab) feat: add hover animation effects
 [2026-11-29 09:52:05 UTC] (6707348c) perf: defer non-critical scripts
+[2026-11-29 11:02:39 UTC] (5c09f407) fix: patch overflow on small screens
