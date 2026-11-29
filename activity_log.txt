@@ -4786,3 +4786,4 @@
 [2026-11-29 03:03:03 UTC] (36e54f77) style: adjust line breaks in components
 [2026-11-29 03:31:59 UTC] (0eccb3aa) perf: defer non-critical scripts
 [2026-11-29 03:31:59 UTC] (a11c9fa6) fix: patch overflow on small screens
+[2026-11-29 07:05:55 UTC] (59d6f5cb) fix: fix image aspect ratio on Safari
