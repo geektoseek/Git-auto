@@ -4797,3 +4797,4 @@
 [2026-11-29 11:02:39 UTC] (22ef1998) chore: update CI pipeline notes
 [2026-11-29 11:02:39 UTC] (be374037) fix: correct z-index layering issue
 [2026-11-29 12:01:23 UTC] (7c9e3e79) refactor: extract reusable utility
+[2026-11-29 13:12:30 UTC] (97c68b6c) feat: improve hero section visuals
