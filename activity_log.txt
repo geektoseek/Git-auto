@@ -4795,3 +4795,4 @@
 [2026-11-29 09:52:05 UTC] (6707348c) perf: defer non-critical scripts
 [2026-11-29 11:02:39 UTC] (5c09f407) fix: patch overflow on small screens
 [2026-11-29 11:02:39 UTC] (22ef1998) chore: update CI pipeline notes
+[2026-11-29 11:02:39 UTC] (be374037) fix: correct z-index layering issue
