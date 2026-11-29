@@ -4800,3 +4800,4 @@
 [2026-11-29 13:12:30 UTC] (97c68b6c) feat: improve hero section visuals
 [2026-11-29 13:47:41 UTC] (2261ad8d) chore: update .gitignore entries
 [2026-11-29 13:47:41 UTC] (90b96f0e) perf: optimize image loading strategy
+[2026-11-29 14:29:10 UTC] (d48bbd98) perf: preload critical fonts
