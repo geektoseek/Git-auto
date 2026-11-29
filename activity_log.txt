@@ -4777,3 +4777,4 @@
 [2026-11-28 08:56:30 UTC] (e78a969b) refactor: move constants to config file
 [2026-11-29 00:42:51 UTC] (0b66400d) feat: enhance card component design
 [2026-11-29 00:42:51 UTC] (d3cdab3c) style: clean up trailing whitespace
+[2026-11-29 01:12:03 UTC] (d4105483) perf: compress background assets
