@@ -4809,3 +4809,4 @@
 [2026-11-30 00:45:40 UTC] (d6e0fd9f) refactor: move constants to config file
 [2026-11-30 01:28:58 UTC] (2bd71777) style: apply consistent naming convention
 [2026-11-30 01:28:58 UTC] (a715f703) style: apply consistent naming convention
+[2026-11-30 01:28:58 UTC] (4514a350) docs: update tech stack references
