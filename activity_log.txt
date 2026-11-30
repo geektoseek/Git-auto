@@ -4832,3 +4832,4 @@
 [2026-11-30 13:49:30 UTC] (95523ccf) refactor: move constants to config file
 [2026-11-30 13:49:30 UTC] (4fce3b67) perf: optimize image loading strategy
 [2026-11-30 15:12:03 UTC] (205817cc) style: improve code readability
+[2026-11-30 16:13:23 UTC] (c2efac5a) style: align table formatting in docs
