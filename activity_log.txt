@@ -4828,3 +4828,4 @@
 [2026-11-30 11:05:59 UTC] (03f17b6a) fix: patch scroll position reset
 [2026-11-30 11:05:59 UTC] (fc6be266) fix: fix transition timing mismatch
 [2026-11-30 12:23:06 UTC] (5968a4be) docs: clarify installation instructions
+[2026-11-30 12:23:06 UTC] (13a76c2f) perf: reduce bundle size
