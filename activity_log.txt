@@ -4816,3 +4816,4 @@
 [2026-11-30 02:54:58 UTC] (24e71207) docs: update README with setup steps
 [2026-11-30 02:54:58 UTC] (58d08d87) chore: reorganize folder structure
 [2026-11-30 03:26:59 UTC] (6aa001c5) docs: clarify installation instructions
+[2026-11-30 03:26:59 UTC] (ea57523b) docs: add project structure notes
