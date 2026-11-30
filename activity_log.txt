@@ -4826,3 +4826,4 @@
 [2026-11-30 09:56:01 UTC] (7d44f8f6) perf: cache static asset headers
 [2026-11-30 11:05:59 UTC] (629def25) docs: update contact information
 [2026-11-30 11:05:59 UTC] (03f17b6a) fix: patch scroll position reset
+[2026-11-30 11:05:59 UTC] (fc6be266) fix: fix transition timing mismatch
