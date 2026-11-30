@@ -4807,3 +4807,4 @@
 [2026-11-30 00:45:40 UTC] (a02bfd87) style: reformat CSS variables section
 [2026-11-30 00:45:40 UTC] (9bc44868) docs: add usage examples
 [2026-11-30 00:45:40 UTC] (d6e0fd9f) refactor: move constants to config file
+[2026-11-30 01:28:58 UTC] (2bd71777) style: apply consistent naming convention
