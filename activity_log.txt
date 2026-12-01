@@ -4841,3 +4841,4 @@
 [2026-11-30 19:55:15 UTC] (56bd5c73) feat: enhance UI component structure
 [2026-12-01 00:16:15 UTC] (4add235a) feat: improve mobile navigation flow
 [2026-12-01 00:16:15 UTC] (b7bca3cc) style: clean up unused class names
+[2026-12-01 01:46:45 UTC] (b7bceadd) refactor: reduce component nesting
