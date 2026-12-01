@@ -4864,3 +4864,4 @@
 [2026-12-01 07:32:31 UTC] (98722cb9) perf: reduce bundle size
 [2026-12-01 07:50:41 UTC] (15428c1c) style: reformat CSS variables section
 [2026-12-01 07:50:41 UTC] (ecc65bbf) feat: add smooth scroll behavior
+[2026-12-01 08:18:27 UTC] (d9dd236a) chore: reorganize folder structure
