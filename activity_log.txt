@@ -4860,3 +4860,4 @@
 [2026-12-01 06:52:42 UTC] (9ffef57a) chore: update dependencies
 [2026-12-01 06:52:42 UTC] (37b8e6c6) perf: improve scroll event throttling
 [2026-12-01 07:32:31 UTC] (d892762b) style: clean up unused class names
+[2026-12-01 07:32:31 UTC] (248764ef) fix: patch scroll position reset
