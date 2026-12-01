@@ -4842,3 +4842,4 @@
 [2026-12-01 00:16:15 UTC] (4add235a) feat: improve mobile navigation flow
 [2026-12-01 00:16:15 UTC] (b7bca3cc) style: clean up unused class names
 [2026-12-01 01:46:45 UTC] (b7bceadd) refactor: reduce component nesting
+[2026-12-01 01:46:45 UTC] (94a12e52) feat: add responsive layout improvements
