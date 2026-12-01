@@ -4856,3 +4856,4 @@
 [2026-12-01 06:04:41 UTC] (0f225b2b) perf: defer non-critical scripts
 [2026-12-01 06:04:41 UTC] (19334bd2) perf: reduce animation repaints
 [2026-12-01 06:04:41 UTC] (a37d7833) chore: bump package version
+[2026-12-01 06:52:42 UTC] (f2d9a663) chore: sync lockfile
