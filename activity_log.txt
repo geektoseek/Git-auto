@@ -4849,3 +4849,4 @@
 [2026-12-01 03:56:45 UTC] (cbdd76fd) chore: update dependencies
 [2026-12-01 03:56:45 UTC] (2ef01b79) docs: improve changelog entries
 [2026-12-01 04:40:44 UTC] (f6dd617f) feat: add new section styles
+[2026-12-01 04:40:45 UTC] (d1716b80) feat: add smooth scroll behavior
