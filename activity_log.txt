@@ -4855,3 +4855,4 @@
 [2026-12-01 05:13:01 UTC] (44000ce2) fix: resolve CSS specificity conflict
 [2026-12-01 06:04:41 UTC] (0f225b2b) perf: defer non-critical scripts
 [2026-12-01 06:04:41 UTC] (19334bd2) perf: reduce animation repaints
+[2026-12-01 06:04:41 UTC] (a37d7833) chore: bump package version
