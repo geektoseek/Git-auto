@@ -4852,3 +4852,4 @@
 [2026-12-01 04:40:45 UTC] (d1716b80) feat: add smooth scroll behavior
 [2026-12-01 04:40:45 UTC] (8ef27d78) fix: fix font loading fallback
 [2026-12-01 05:13:01 UTC] (406509bf) perf: preload critical fonts
+[2026-12-01 05:13:01 UTC] (44000ce2) fix: resolve CSS specificity conflict
