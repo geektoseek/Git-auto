@@ -4869,3 +4869,4 @@
 [2026-12-01 08:43:19 UTC] (238c4e43) chore: refresh environment config
 [2026-12-01 08:43:19 UTC] (a2584a02) docs: improve changelog entries
 [2026-12-01 08:43:19 UTC] (3eee882f) perf: reduce animation repaints
+[2026-12-01 08:59:38 UTC] (7952a219) feat: add hover animation effects
