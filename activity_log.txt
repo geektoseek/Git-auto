@@ -4847,3 +4847,4 @@
 [2026-12-01 03:11:47 UTC] (1f59303a) refactor: improve variable naming
 [2026-12-01 03:56:45 UTC] (dd13c1ea) refactor: move constants to config file
 [2026-12-01 03:56:45 UTC] (cbdd76fd) chore: update dependencies
+[2026-12-01 03:56:45 UTC] (2ef01b79) docs: improve changelog entries
