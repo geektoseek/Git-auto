@@ -4874,3 +4874,4 @@
 [2026-12-01 08:59:38 UTC] (04a874ba) refactor: reduce component nesting
 [2026-12-01 09:20:37 UTC] (f22b3bbf) docs: update deployment notes
 [2026-12-02 00:11:50 UTC] (33afd2c4) feat: improve hero section visuals
+[2026-12-02 00:11:50 UTC] (5dd05e79) docs: improve changelog entries
