@@ -4894,3 +4894,4 @@
 [2026-12-02 08:03:43 UTC] (ede6d412) refactor: clean up legacy code
 [2026-12-02 08:03:43 UTC] (3c9c3e35) chore: update dependencies
 [2026-12-02 08:03:43 UTC] (db3be37a) chore: sync lockfile
+[2026-12-02 08:17:30 UTC] (484422d0) docs: improve changelog entries
