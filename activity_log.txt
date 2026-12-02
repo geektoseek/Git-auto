@@ -4890,3 +4890,4 @@
 [2026-12-02 06:07:11 UTC] (a58e31c4) perf: cache static asset headers
 [2026-12-02 06:07:11 UTC] (388ef95f) chore: update .gitignore entries
 [2026-12-02 07:09:09 UTC] (27e90b97) style: improve code readability
+[2026-12-02 07:09:09 UTC] (890752e3) perf: cache static asset headers
