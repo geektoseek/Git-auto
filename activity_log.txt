@@ -4896,3 +4896,4 @@
 [2026-12-02 08:03:43 UTC] (db3be37a) chore: sync lockfile
 [2026-12-02 08:17:30 UTC] (484422d0) docs: improve changelog entries
 [2026-12-02 09:18:19 UTC] (0f47d14c) docs: add usage examples
+[2026-12-02 10:40:31 UTC] (919f31ae) perf: improve scroll event throttling
