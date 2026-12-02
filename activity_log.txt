@@ -4879,3 +4879,4 @@
 [2026-12-02 02:06:59 UTC] (89fb8c1b) fix: resolve button hover state bug
 [2026-12-02 02:06:59 UTC] (5682b8a0) refactor: optimize asset references
 [2026-12-02 02:06:59 UTC] (e16def65) perf: defer non-critical scripts
+[2026-12-02 03:55:27 UTC] (23d1de6a) style: reorganize import order
