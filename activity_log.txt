@@ -4881,3 +4881,4 @@
 [2026-12-02 02:06:59 UTC] (e16def65) perf: defer non-critical scripts
 [2026-12-02 03:55:27 UTC] (23d1de6a) style: reorganize import order
 [2026-12-02 03:55:27 UTC] (d50ac2de) refactor: split large component into smaller parts
+[2026-12-02 03:55:27 UTC] (1cd87f36) docs: add inline code comments
