@@ -4913,3 +4913,4 @@
 [2026-12-03 02:26:49 UTC] (8a91fa5a) fix: fix image aspect ratio on Safari
 [2026-12-03 02:26:49 UTC] (981a7378) chore: bump package version
 [2026-12-03 03:40:24 UTC] (3f38dad6) refactor: clean up legacy code
+[2026-12-03 03:40:24 UTC] (bc1447c7) docs: add project structure notes
