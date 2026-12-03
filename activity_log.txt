@@ -4934,3 +4934,4 @@
 [2026-12-03 13:41:51 UTC] (466f6297) docs: update tech stack references
 [2026-12-03 14:58:07 UTC] (7c905ea8) style: clean up trailing whitespace
 [2026-12-03 14:58:07 UTC] (f2e66db8) docs: add project structure notes
+[2026-12-03 14:58:07 UTC] (985ada35) perf: reduce animation repaints
