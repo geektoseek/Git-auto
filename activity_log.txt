@@ -4928,3 +4928,4 @@
 [2026-12-03 10:08:58 UTC] (3f45e692) style: reformat CSS variables section
 [2026-12-03 10:38:09 UTC] (246ee60f) feat: enhance card component design
 [2026-12-03 11:55:52 UTC] (f8a06ddd) docs: improve changelog entries
+[2026-12-03 12:40:17 UTC] (018cf1a4) style: normalize quote style
