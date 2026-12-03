@@ -4911,3 +4911,4 @@
 [2026-12-03 01:06:07 UTC] (6c80653f) style: clean up unused class names
 [2026-12-03 02:26:49 UTC] (51f01e3b) chore: add editor config settings
 [2026-12-03 02:26:49 UTC] (8a91fa5a) fix: fix image aspect ratio on Safari
+[2026-12-03 02:26:49 UTC] (981a7378) chore: bump package version
