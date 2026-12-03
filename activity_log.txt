@@ -4938,3 +4938,4 @@
 [2026-12-03 15:17:44 UTC] (c55eb9f1) docs: update README with setup steps
 [2026-12-03 15:55:32 UTC] (1b6560e3) chore: update dependencies
 [2026-12-03 16:32:08 UTC] (4b8b502a) feat: add footer link updates
+[2026-12-03 16:32:08 UTC] (fb5f46d3) chore: update CI pipeline notes
