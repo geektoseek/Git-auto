@@ -4915,3 +4915,4 @@
 [2026-12-03 03:40:24 UTC] (3f38dad6) refactor: clean up legacy code
 [2026-12-03 03:40:24 UTC] (bc1447c7) docs: add project structure notes
 [2026-12-03 04:20:03 UTC] (2b159566) perf: reduce bundle size
+[2026-12-03 04:20:03 UTC] (7094db0f) docs: improve component documentation
