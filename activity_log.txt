@@ -4919,3 +4919,4 @@
 [2026-12-03 05:28:17 UTC] (729df781) perf: preload critical fonts
 [2026-12-03 05:28:17 UTC] (8d815256) perf: preload critical fonts
 [2026-12-03 07:00:37 UTC] (e3dc6ca7) docs: update README with setup steps
+[2026-12-03 07:00:37 UTC] (94cf8ba5) feat: add smooth scroll behavior
