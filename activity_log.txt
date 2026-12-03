@@ -4924,3 +4924,4 @@
 [2026-12-03 08:39:02 UTC] (434c5887) perf: compress background assets
 [2026-12-03 09:15:25 UTC] (e8754511) feat: implement dynamic content loading
 [2026-12-03 09:15:25 UTC] (4627795e) style: reorganize import order
+[2026-12-03 09:15:25 UTC] (84717488) docs: clarify installation instructions
