@@ -4972,3 +4972,4 @@
 [2026-12-04 15:38:30 UTC] (a80b4401) docs: update tech stack references
 [2026-12-04 15:38:30 UTC] (021966f6) chore: add editor config settings
 [2026-12-04 16:11:56 UTC] (b72b22b9) feat: implement dynamic content loading
+[2026-12-04 16:11:56 UTC] (7856d279) style: normalize quote style
