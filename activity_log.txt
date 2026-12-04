@@ -4970,3 +4970,4 @@
 [2026-12-04 11:27:20 UTC] (9b89e840) chore: update CI pipeline notes
 [2026-12-04 14:41:41 UTC] (903f1199) perf: reduce bundle size
 [2026-12-04 15:38:30 UTC] (a80b4401) docs: update tech stack references
+[2026-12-04 15:38:30 UTC] (021966f6) chore: add editor config settings
