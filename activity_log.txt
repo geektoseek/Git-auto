@@ -4967,3 +4967,4 @@
 [2026-12-04 11:03:32 UTC] (b1451ce1) perf: lazy load below-fold sections
 [2026-12-04 11:27:20 UTC] (6ddc86cd) style: adjust line breaks in components
 [2026-12-04 11:27:20 UTC] (2b616630) chore: update .gitignore entries
+[2026-12-04 11:27:20 UTC] (9b89e840) chore: update CI pipeline notes
