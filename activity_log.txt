@@ -4946,3 +4946,4 @@
 [2026-12-04 01:29:53 UTC] (a945d5a1) fix: fix font loading fallback
 [2026-12-04 02:01:47 UTC] (c6b88561) fix: fix image aspect ratio on Safari
 [2026-12-04 02:01:47 UTC] (e84d1f14) docs: add usage examples
+[2026-12-04 02:52:01 UTC] (8fa9969f) chore: clean up build artifacts
