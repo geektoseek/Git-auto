@@ -4953,3 +4953,4 @@
 [2026-12-04 04:24:37 UTC] (d7fe15dd) docs: improve changelog entries
 [2026-12-04 04:24:37 UTC] (4cbfe70d) refactor: extract reusable utility
 [2026-12-04 05:06:37 UTC] (0df6d748) style: clean up unused class names
+[2026-12-04 05:06:37 UTC] (90f77213) perf: lazy load below-fold sections
