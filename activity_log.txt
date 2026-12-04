@@ -4948,3 +4948,4 @@
 [2026-12-04 02:01:47 UTC] (e84d1f14) docs: add usage examples
 [2026-12-04 02:52:01 UTC] (8fa9969f) chore: clean up build artifacts
 [2026-12-04 03:36:21 UTC] (9be3e4b4) chore: refresh environment config
+[2026-12-04 03:36:21 UTC] (751aae88) fix: patch scroll position reset
