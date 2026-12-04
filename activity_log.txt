@@ -4943,3 +4943,4 @@
 [2026-12-03 16:55:34 UTC] (8578d8dd) docs: update deployment notes
 [2026-12-04 00:54:18 UTC] (1d32fa91) refactor: reduce component nesting
 [2026-12-04 00:54:18 UTC] (747ae0b2) style: format code with consistent spacing
+[2026-12-04 01:29:53 UTC] (a945d5a1) fix: fix font loading fallback
