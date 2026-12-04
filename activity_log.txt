@@ -4950,3 +4950,4 @@
 [2026-12-04 03:36:21 UTC] (9be3e4b4) chore: refresh environment config
 [2026-12-04 03:36:21 UTC] (751aae88) fix: patch scroll position reset
 [2026-12-04 04:24:37 UTC] (7e9b7b07) style: clean up trailing whitespace
+[2026-12-04 04:24:37 UTC] (d7fe15dd) docs: improve changelog entries
