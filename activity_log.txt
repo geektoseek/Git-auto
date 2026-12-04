@@ -4968,3 +4968,4 @@
 [2026-12-04 11:27:20 UTC] (6ddc86cd) style: adjust line breaks in components
 [2026-12-04 11:27:20 UTC] (2b616630) chore: update .gitignore entries
 [2026-12-04 11:27:20 UTC] (9b89e840) chore: update CI pipeline notes
+[2026-12-04 14:41:41 UTC] (903f1199) perf: reduce bundle size
