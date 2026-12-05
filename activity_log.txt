@@ -4998,3 +4998,4 @@
 [2026-12-05 10:14:12 UTC] (71591d9f) feat: enhance UI component structure
 [2026-12-05 11:13:10 UTC] (ab06df21) chore: reorganize folder structure
 [2026-12-05 11:13:10 UTC] (e5ab51ce) feat: add hover animation effects
+[2026-12-05 12:03:36 UTC] (8e3338cf) docs: clarify installation instructions
