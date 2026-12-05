@@ -4984,3 +4984,4 @@
 [2026-12-05 02:22:59 UTC] (97264a63) refactor: consolidate repeated styles
 [2026-12-05 02:22:59 UTC] (3b4b57d7) fix: fix image aspect ratio on Safari
 [2026-12-05 02:41:01 UTC] (ba6914c4) perf: reduce bundle size
+[2026-12-05 03:00:59 UTC] (ef160795) refactor: restructure section layout
