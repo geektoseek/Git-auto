@@ -4980,3 +4980,4 @@
 [2026-12-05 00:36:52 UTC] (7e541a87) feat: implement dynamic content loading
 [2026-12-05 01:20:37 UTC] (c67647c5) refactor: restructure section layout
 [2026-12-05 01:56:06 UTC] (8fcf05fe) refactor: simplify component logic
+[2026-12-05 01:56:06 UTC] (020c2b72) perf: defer non-critical scripts
