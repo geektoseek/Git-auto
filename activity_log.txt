@@ -4987,3 +4987,4 @@
 [2026-12-05 03:00:59 UTC] (ef160795) refactor: restructure section layout
 [2026-12-05 03:00:59 UTC] (ecf0ab8b) refactor: move constants to config file
 [2026-12-05 03:39:12 UTC] (cea43a3a) feat: add new section styles
+[2026-12-05 04:07:05 UTC] (7ac8a6d2) style: align table formatting in docs
