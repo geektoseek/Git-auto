@@ -5008,3 +5008,4 @@
 [2026-12-05 14:38:50 UTC] (4e3931a3) refactor: split large component into smaller parts
 [2026-12-05 15:30:04 UTC] (8b21d84d) chore: sync lockfile
 [2026-12-05 15:30:04 UTC] (47e720c8) chore: add editor config settings
+[2026-12-05 16:04:30 UTC] (17d0360a) docs: improve changelog entries
