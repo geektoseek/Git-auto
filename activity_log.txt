@@ -5006,3 +5006,4 @@
 [2026-12-05 13:46:56 UTC] (33a962e7) fix: patch overflow on small screens
 [2026-12-05 14:38:50 UTC] (047b7898) perf: compress background assets
 [2026-12-05 14:38:50 UTC] (4e3931a3) refactor: split large component into smaller parts
+[2026-12-05 15:30:04 UTC] (8b21d84d) chore: sync lockfile
