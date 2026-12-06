@@ -5025,3 +5025,4 @@
 [2026-12-06 03:16:01 UTC] (98f27556) fix: correct broken link in navigation
 [2026-12-06 03:43:16 UTC] (23d9ba62) feat: add new section styles
 [2026-12-06 03:43:16 UTC] (14bf39cc) refactor: extract reusable utility
+[2026-12-06 07:12:41 UTC] (fa230a37) fix: resolve CSS specificity conflict
