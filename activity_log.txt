@@ -5035,3 +5035,4 @@
 [2026-12-06 09:54:57 UTC] (fd3a34ef) chore: update dependencies
 [2026-12-06 09:54:57 UTC] (1c289745) feat: add hover animation effects
 [2026-12-06 09:54:57 UTC] (693d66b0) docs: add usage examples
+[2026-12-06 10:56:00 UTC] (5a4ed7d5) chore: reorganize folder structure
