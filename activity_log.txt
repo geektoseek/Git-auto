@@ -5010,3 +5010,4 @@
 [2026-12-05 15:30:04 UTC] (47e720c8) chore: add editor config settings
 [2026-12-05 16:04:30 UTC] (17d0360a) docs: improve changelog entries
 [2026-12-05 16:04:30 UTC] (be4c9644) chore: refresh environment config
+[2026-12-06 00:32:35 UTC] (059b3815) refactor: extract reusable utility
