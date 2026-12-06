@@ -5029,3 +5029,4 @@
 [2026-12-06 07:12:41 UTC] (5a6722a1) perf: compress background assets
 [2026-12-06 08:13:26 UTC] (902d258e) docs: improve changelog entries
 [2026-12-06 08:13:26 UTC] (857bd883) docs: improve changelog entries
+[2026-12-06 08:56:32 UTC] (7cde4bf6) perf: preload critical fonts
