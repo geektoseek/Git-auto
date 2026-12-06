@@ -5016,3 +5016,4 @@
 [2026-12-06 01:02:59 UTC] (3a8b5de0) feat: enhance UI component structure
 [2026-12-06 01:02:59 UTC] (8ae381ec) perf: defer non-critical scripts
 [2026-12-06 01:36:57 UTC] (b04fb127) fix: fix image aspect ratio on Safari
+[2026-12-06 01:54:33 UTC] (7bbf7b8d) chore: clean up build artifacts
