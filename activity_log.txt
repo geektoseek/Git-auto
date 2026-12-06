@@ -5034,3 +5034,4 @@
 [2026-12-06 08:56:32 UTC] (c8000343) perf: lazy load below-fold sections
 [2026-12-06 09:54:57 UTC] (fd3a34ef) chore: update dependencies
 [2026-12-06 09:54:57 UTC] (1c289745) feat: add hover animation effects
+[2026-12-06 09:54:57 UTC] (693d66b0) docs: add usage examples
