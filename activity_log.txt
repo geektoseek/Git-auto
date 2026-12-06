@@ -5019,3 +5019,4 @@
 [2026-12-06 01:54:33 UTC] (7bbf7b8d) chore: clean up build artifacts
 [2026-12-06 02:41:18 UTC] (a2035490) style: reformat CSS variables section
 [2026-12-06 02:41:18 UTC] (d61f790c) docs: add usage examples
+[2026-12-06 02:41:18 UTC] (712b8be7) chore: reorganize folder structure
