@@ -5027,3 +5027,4 @@
 [2026-12-06 03:43:16 UTC] (14bf39cc) refactor: extract reusable utility
 [2026-12-06 07:12:41 UTC] (fa230a37) fix: resolve CSS specificity conflict
 [2026-12-06 07:12:41 UTC] (5a6722a1) perf: compress background assets
+[2026-12-06 08:13:26 UTC] (902d258e) docs: improve changelog entries
