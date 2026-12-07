@@ -5043,3 +5043,4 @@
 [2026-12-07 01:19:07 UTC] (e2b4e1f1) feat: enhance card component design
 [2026-12-07 01:19:07 UTC] (b8f189ab) chore: sync lockfile
 [2026-12-07 01:49:30 UTC] (b65111d9) chore: bump package version
+[2026-12-07 02:05:23 UTC] (a15f0f23) fix: correct z-index layering issue
