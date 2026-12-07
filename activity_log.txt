@@ -5048,3 +5048,4 @@
 [2026-12-07 02:50:49 UTC] (9496eb17) docs: update deployment notes
 [2026-12-07 02:50:49 UTC] (4a179e1d) refactor: split large component into smaller parts
 [2026-12-07 03:31:35 UTC] (891d5c26) perf: minify inline SVGs
+[2026-12-07 03:31:35 UTC] (0294cd64) feat: add hover animation effects
