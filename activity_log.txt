@@ -5057,3 +5057,4 @@
 [2026-12-07 10:59:36 UTC] (eae1036f) refactor: optimize asset references
 [2026-12-07 12:10:23 UTC] (977e2e92) refactor: consolidate repeated styles
 [2026-12-07 12:10:23 UTC] (0a267e77) style: reformat CSS variables section
+[2026-12-07 12:10:23 UTC] (3da81dfb) docs: add usage examples
