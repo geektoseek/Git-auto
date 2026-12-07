@@ -5059,3 +5059,4 @@
 [2026-12-07 12:10:23 UTC] (0a267e77) style: reformat CSS variables section
 [2026-12-07 12:10:23 UTC] (3da81dfb) docs: add usage examples
 [2026-12-07 13:37:06 UTC] (c0a52568) refactor: split large component into smaller parts
+[2026-12-07 15:01:27 UTC] (800e10fa) refactor: extract reusable utility
