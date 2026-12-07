@@ -5051,3 +5051,4 @@
 [2026-12-07 03:31:35 UTC] (0294cd64) feat: add hover animation effects
 [2026-12-07 04:03:28 UTC] (ec8bf15c) style: clean up unused class names
 [2026-12-07 07:48:05 UTC] (d23680c0) perf: compress background assets
+[2026-12-07 08:59:00 UTC] (02be2ee5) docs: add project structure notes
