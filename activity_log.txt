@@ -5063,3 +5063,4 @@
 [2026-12-07 16:20:05 UTC] (29bbb61d) fix: resolve CSS specificity conflict
 [2026-12-07 17:27:20 UTC] (3a6a462f) refactor: restructure section layout
 [2026-12-07 19:04:51 UTC] (56f5b0f4) chore: sync lockfile
+[2026-12-07 20:28:29 UTC] (6df0646e) feat: improve mobile navigation flow
