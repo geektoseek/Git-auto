@@ -5052,3 +5052,4 @@
 [2026-12-07 04:03:28 UTC] (ec8bf15c) style: clean up unused class names
 [2026-12-07 07:48:05 UTC] (d23680c0) perf: compress background assets
 [2026-12-07 08:59:00 UTC] (02be2ee5) docs: add project structure notes
+[2026-12-07 09:54:09 UTC] (b567641e) refactor: clean up legacy code
