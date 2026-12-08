@@ -5095,3 +5095,4 @@
 [2026-12-08 05:57:41 UTC] (f3834acb) style: reformat CSS variables section
 [2026-12-08 05:57:41 UTC] (a8f4db5f) chore: clean up build artifacts
 [2026-12-08 06:15:07 UTC] (f5dfeca8) perf: minify inline SVGs
+[2026-12-08 06:28:17 UTC] (d905e13d) feat: improve mobile navigation flow
