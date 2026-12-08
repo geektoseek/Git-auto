@@ -5085,3 +5085,4 @@
 [2026-12-08 03:50:27 UTC] (619d1b2e) feat: improve hero section visuals
 [2026-12-08 03:50:27 UTC] (a458b15d) docs: update contact information
 [2026-12-08 04:36:23 UTC] (8c236600) style: adjust line breaks in components
+[2026-12-08 04:36:23 UTC] (5dd1495f) fix: correct z-index layering issue
