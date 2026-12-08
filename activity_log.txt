@@ -5075,3 +5075,4 @@
 [2026-12-08 00:41:30 UTC] (c30e581b) fix: patch overflow on small screens
 [2026-12-08 01:48:27 UTC] (7c9b90e6) docs: add project structure notes
 [2026-12-08 01:48:28 UTC] (8c15e454) docs: update deployment notes
+[2026-12-08 02:35:37 UTC] (5367ca78) perf: preload critical fonts
