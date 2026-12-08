@@ -5073,3 +5073,4 @@
 [2026-12-08 00:41:30 UTC] (b2dd26f8) style: format code with consistent spacing
 [2026-12-08 00:41:30 UTC] (6d55d3c8) perf: lazy load below-fold sections
 [2026-12-08 00:41:30 UTC] (c30e581b) fix: patch overflow on small screens
+[2026-12-08 01:48:27 UTC] (7c9b90e6) docs: add project structure notes
