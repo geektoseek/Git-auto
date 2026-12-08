@@ -5097,3 +5097,4 @@
 [2026-12-08 06:15:07 UTC] (f5dfeca8) perf: minify inline SVGs
 [2026-12-08 06:28:17 UTC] (d905e13d) feat: improve mobile navigation flow
 [2026-12-08 06:43:00 UTC] (2361e590) feat: add footer link updates
+[2026-12-08 06:43:00 UTC] (8641ebc5) docs: add project structure notes
