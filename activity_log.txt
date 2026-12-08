@@ -5094,3 +5094,4 @@
 [2026-12-08 05:57:41 UTC] (cfe0fff5) fix: patch overflow on small screens
 [2026-12-08 05:57:41 UTC] (f3834acb) style: reformat CSS variables section
 [2026-12-08 05:57:41 UTC] (a8f4db5f) chore: clean up build artifacts
+[2026-12-08 06:15:07 UTC] (f5dfeca8) perf: minify inline SVGs
