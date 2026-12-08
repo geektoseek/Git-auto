@@ -5081,3 +5081,4 @@
 [2026-12-08 03:01:33 UTC] (8c9cf2a5) perf: optimize image loading strategy
 [2026-12-08 03:01:33 UTC] (9b8a1d2a) perf: optimize image loading strategy
 [2026-12-08 03:30:47 UTC] (e46ef615) refactor: improve variable naming
+[2026-12-08 03:30:47 UTC] (4e69c350) fix: correct z-index layering issue
