@@ -5120,3 +5120,4 @@
 [2026-12-09 03:11:23 UTC] (ab432834) refactor: move constants to config file
 [2026-12-09 03:11:23 UTC] (6a5c21c1) chore: bump package version
 [2026-12-09 03:55:35 UTC] (d44e15bb) docs: improve changelog entries
+[2026-12-09 03:55:35 UTC] (1e16f31c) docs: update deployment notes
