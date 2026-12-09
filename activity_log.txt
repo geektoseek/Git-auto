@@ -5128,3 +5128,4 @@
 [2026-12-09 04:41:53 UTC] (24376f60) style: clean up unused class names
 [2026-12-09 04:41:53 UTC] (43c3cc5b) fix: resolve CSS specificity conflict
 [2026-12-09 05:07:32 UTC] (62fa4696) style: normalize quote style
+[2026-12-09 06:03:54 UTC] (62f25136) fix: correct broken link in navigation
