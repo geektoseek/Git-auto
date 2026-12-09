@@ -5123,3 +5123,4 @@
 [2026-12-09 03:55:35 UTC] (1e16f31c) docs: update deployment notes
 [2026-12-09 04:09:58 UTC] (6c23b4c8) refactor: optimize asset references
 [2026-12-09 04:09:58 UTC] (e978b79e) feat: add smooth scroll behavior
+[2026-12-09 04:09:58 UTC] (f69a9b8c) perf: defer non-critical scripts
