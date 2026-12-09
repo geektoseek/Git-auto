@@ -5105,3 +5105,4 @@
 [2026-12-08 07:15:41 UTC] (1708b15f) docs: add project structure notes
 [2026-12-08 07:15:41 UTC] (20c65636) docs: update tech stack references
 [2026-12-09 00:09:48 UTC] (da1b0769) docs: update contact information
+[2026-12-09 00:09:48 UTC] (fdf29199) chore: add editor config settings
