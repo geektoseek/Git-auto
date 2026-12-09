@@ -5122,3 +5122,4 @@
 [2026-12-09 03:55:35 UTC] (d44e15bb) docs: improve changelog entries
 [2026-12-09 03:55:35 UTC] (1e16f31c) docs: update deployment notes
 [2026-12-09 04:09:58 UTC] (6c23b4c8) refactor: optimize asset references
+[2026-12-09 04:09:58 UTC] (e978b79e) feat: add smooth scroll behavior
