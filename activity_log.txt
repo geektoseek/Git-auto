@@ -5126,3 +5126,4 @@
 [2026-12-09 04:09:58 UTC] (f69a9b8c) perf: defer non-critical scripts
 [2026-12-09 04:41:53 UTC] (463b82ec) refactor: optimize asset references
 [2026-12-09 04:41:53 UTC] (24376f60) style: clean up unused class names
+[2026-12-09 04:41:53 UTC] (43c3cc5b) fix: resolve CSS specificity conflict
