@@ -5143,3 +5143,4 @@
 [2026-12-10 03:40:31 UTC] (dfd2a66f) chore: update .gitignore entries
 [2026-12-10 04:16:36 UTC] (57b44146) chore: update dependencies
 [2026-12-10 04:16:36 UTC] (a1ee152c) style: clean up unused class names
+[2026-12-10 05:01:34 UTC] (b211c3c7) fix: resolve CSS specificity conflict
