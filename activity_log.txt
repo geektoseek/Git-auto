@@ -5130,3 +5130,4 @@
 [2026-12-09 05:07:32 UTC] (62fa4696) style: normalize quote style
 [2026-12-09 06:03:54 UTC] (62f25136) fix: correct broken link in navigation
 [2026-12-10 00:17:17 UTC] (e9d62fc8) perf: optimize image loading strategy
+[2026-12-10 00:57:01 UTC] (839cb3f5) docs: add project structure notes
