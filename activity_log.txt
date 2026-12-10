@@ -5157,3 +5157,4 @@
 [2026-12-10 08:22:56 UTC] (7508f019) chore: refresh environment config
 [2026-12-10 08:22:56 UTC] (e312fc01) feat: improve hero section visuals
 [2026-12-10 08:22:56 UTC] (60c27783) fix: resolve CSS specificity conflict
+[2026-12-10 08:47:50 UTC] (ed44fd2c) perf: improve scroll event throttling
