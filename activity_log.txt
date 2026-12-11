@@ -5169,3 +5169,4 @@
 [2026-12-11 03:36:19 UTC] (5f1c54c1) docs: update deployment notes
 [2026-12-11 03:36:19 UTC] (fe11ad5a) chore: remove unused imports
 [2026-12-11 03:54:57 UTC] (65f8ca93) fix: resolve alignment issue on mobile
+[2026-12-11 03:54:57 UTC] (d5f8d161) refactor: reduce component nesting
