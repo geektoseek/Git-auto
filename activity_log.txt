@@ -5181,3 +5181,4 @@
 [2026-12-11 07:20:31 UTC] (7aafbb07) docs: improve changelog entries
 [2026-12-11 07:20:31 UTC] (eaffd557) refactor: restructure section layout
 [2026-12-11 07:47:05 UTC] (63b2c6f8) docs: update deployment notes
+[2026-12-11 07:47:05 UTC] (0c381eeb) chore: add editor config settings
