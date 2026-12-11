@@ -5190,3 +5190,4 @@
 [2026-12-11 08:51:49 UTC] (6b4de207) perf: minify inline SVGs
 [2026-12-11 08:51:49 UTC] (3760b901) docs: update deployment notes
 [2026-12-11 09:25:17 UTC] (3e5ec2e9) docs: update README with setup steps
+[2026-12-11 09:25:17 UTC] (16dde3dd) perf: preload critical fonts
