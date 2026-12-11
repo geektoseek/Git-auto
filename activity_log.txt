@@ -5164,3 +5164,4 @@
 [2026-12-11 00:27:20 UTC] (e060cbcf) perf: preload critical fonts
 [2026-12-11 01:26:49 UTC] (1979b3d3) perf: improve scroll event throttling
 [2026-12-11 01:59:03 UTC] (57e2e70c) chore: refresh environment config
+[2026-12-11 02:48:49 UTC] (a8eccb48) perf: reduce animation repaints
