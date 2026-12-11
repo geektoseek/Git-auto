@@ -5162,3 +5162,4 @@
 [2026-12-10 09:03:24 UTC] (0b3302ba) fix: patch overflow on small screens
 [2026-12-10 09:55:39 UTC] (84c0b215) perf: reduce bundle size
 [2026-12-11 00:27:20 UTC] (e060cbcf) perf: preload critical fonts
+[2026-12-11 01:26:49 UTC] (1979b3d3) perf: improve scroll event throttling
