@@ -5166,3 +5166,4 @@
 [2026-12-11 01:59:03 UTC] (57e2e70c) chore: refresh environment config
 [2026-12-11 02:48:49 UTC] (a8eccb48) perf: reduce animation repaints
 [2026-12-11 02:48:49 UTC] (c1bcd743) fix: resolve CSS specificity conflict
+[2026-12-11 03:36:19 UTC] (5f1c54c1) docs: update deployment notes
