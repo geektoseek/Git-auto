@@ -5203,3 +5203,4 @@
 [2026-12-12 01:53:25 UTC] (f2afb4d5) docs: improve component documentation
 [2026-12-12 02:43:30 UTC] (3dd7955e) docs: improve changelog entries
 [2026-12-12 02:43:30 UTC] (7ddb1435) perf: defer non-critical scripts
+[2026-12-12 02:43:30 UTC] (76ceabd1) feat: add responsive layout improvements
