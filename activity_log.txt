@@ -5220,3 +5220,4 @@
 [2026-12-12 06:36:07 UTC] (25c29eaf) chore: sync lockfile
 [2026-12-12 07:03:28 UTC] (0cdd7074) style: normalize quote style
 [2026-12-12 07:16:23 UTC] (5dc92931) refactor: simplify component logic
+[2026-12-12 07:49:45 UTC] (9dadb6be) fix: resolve CSS specificity conflict
