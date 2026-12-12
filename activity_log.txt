@@ -5210,3 +5210,4 @@
 [2026-12-12 03:46:12 UTC] (ea5316b2) refactor: reduce component nesting
 [2026-12-12 04:25:50 UTC] (946616a7) perf: compress background assets
 [2026-12-12 04:25:50 UTC] (19eb4d66) fix: patch overflow on small screens
+[2026-12-12 04:25:50 UTC] (d140ef74) fix: correct broken link in navigation
