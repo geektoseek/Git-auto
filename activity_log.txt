@@ -5207,3 +5207,4 @@
 [2026-12-12 03:27:35 UTC] (f27dc411) docs: update tech stack references
 [2026-12-12 03:46:12 UTC] (02580d6a) perf: lazy load below-fold sections
 [2026-12-12 03:46:12 UTC] (888f0c9d) style: apply consistent naming convention
+[2026-12-12 03:46:12 UTC] (ea5316b2) refactor: reduce component nesting
