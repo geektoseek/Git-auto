@@ -5248,3 +5248,4 @@
 [2026-12-13 06:03:56 UTC] (4ba467f2) docs: add project structure notes
 [2026-12-13 06:25:20 UTC] (6f7bdbed) refactor: move constants to config file
 [2026-12-13 06:46:47 UTC] (d5b99a81) perf: minify inline SVGs
+[2026-12-13 06:46:47 UTC] (6f396dbf) refactor: optimize asset references
