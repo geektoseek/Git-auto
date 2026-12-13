@@ -5231,3 +5231,4 @@
 [2026-12-13 00:31:33 UTC] (2e6f4d35) refactor: improve variable naming
 [2026-12-13 00:31:33 UTC] (82d14043) perf: optimize image loading strategy
 [2026-12-13 01:25:14 UTC] (2e17217e) fix: fix image aspect ratio on Safari
+[2026-12-13 01:25:14 UTC] (2d8ab500) perf: optimize image loading strategy
