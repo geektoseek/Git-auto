@@ -5246,3 +5246,4 @@
 [2026-12-13 05:44:03 UTC] (40d3574c) docs: update tech stack references
 [2026-12-13 06:03:56 UTC] (3a82d3cb) feat: add hover animation effects
 [2026-12-13 06:03:56 UTC] (4ba467f2) docs: add project structure notes
+[2026-12-13 06:25:20 UTC] (6f7bdbed) refactor: move constants to config file
