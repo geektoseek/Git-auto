@@ -5236,3 +5236,4 @@
 [2026-12-13 02:03:53 UTC] (8d9c8a4f) perf: improve scroll event throttling
 [2026-12-13 02:23:01 UTC] (f3c2421e) perf: lazy load below-fold sections
 [2026-12-13 02:23:01 UTC] (8e4498b7) feat: enhance card component design
+[2026-12-13 03:10:16 UTC] (f6076b1b) fix: resolve CSS specificity conflict
