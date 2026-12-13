@@ -5250,3 +5250,4 @@
 [2026-12-13 06:46:47 UTC] (d5b99a81) perf: minify inline SVGs
 [2026-12-13 06:46:47 UTC] (6f396dbf) refactor: optimize asset references
 [2026-12-13 06:59:40 UTC] (8ea8bd6e) docs: improve changelog entries
+[2026-12-13 06:59:40 UTC] (b34c82f7) refactor: simplify component logic
