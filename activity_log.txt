@@ -5237,3 +5237,4 @@
 [2026-12-13 02:23:01 UTC] (f3c2421e) perf: lazy load below-fold sections
 [2026-12-13 02:23:01 UTC] (8e4498b7) feat: enhance card component design
 [2026-12-13 03:10:16 UTC] (f6076b1b) fix: resolve CSS specificity conflict
+[2026-12-13 04:16:07 UTC] (119aa794) docs: add usage examples
