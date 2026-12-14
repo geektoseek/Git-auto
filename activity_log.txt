@@ -5267,3 +5267,4 @@
 [2026-12-14 02:35:54 UTC] (94b71167) style: improve code readability
 [2026-12-14 02:35:54 UTC] (6ee5fad7) chore: bump package version
 [2026-12-14 03:41:12 UTC] (713560d5) style: format code with consistent spacing
+[2026-12-14 03:41:12 UTC] (3982dec7) fix: resolve CSS specificity conflict
