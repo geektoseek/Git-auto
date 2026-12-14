@@ -5278,3 +5278,4 @@
 [2026-12-14 05:20:09 UTC] (1e2c62df) refactor: extract reusable utility
 [2026-12-14 05:20:09 UTC] (5c837b79) feat: improve hero section visuals
 [2026-12-14 05:52:52 UTC] (4c766da3) docs: add inline code comments
+[2026-12-14 06:26:13 UTC] (b4470a34) refactor: move constants to config file
