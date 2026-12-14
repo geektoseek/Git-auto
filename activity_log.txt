@@ -5276,3 +5276,4 @@
 [2026-12-14 05:03:32 UTC] (47df8877) refactor: extract reusable utility
 [2026-12-14 05:03:32 UTC] (506cbea7) fix: correct z-index layering issue
 [2026-12-14 05:20:09 UTC] (1e2c62df) refactor: extract reusable utility
+[2026-12-14 05:20:09 UTC] (5c837b79) feat: improve hero section visuals
