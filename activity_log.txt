@@ -5289,3 +5289,4 @@
 [2026-12-14 07:21:44 UTC] (498a7dc9) fix: fix transition timing mismatch
 [2026-12-14 08:15:53 UTC] (c2b1d27b) chore: update CI pipeline notes
 [2026-12-14 08:38:17 UTC] (0471edf8) chore: update dependencies
+[2026-12-14 08:57:25 UTC] (d98a6c14) docs: update README with setup steps
