@@ -5261,3 +5261,4 @@
 [2026-12-14 01:14:54 UTC] (9bd1f09a) perf: compress background assets
 [2026-12-14 01:14:54 UTC] (ff9a1e27) feat: add smooth scroll behavior
 [2026-12-14 01:59:31 UTC] (f07669c0) docs: update contact information
+[2026-12-14 01:59:31 UTC] (3b095b13) perf: cache static asset headers
