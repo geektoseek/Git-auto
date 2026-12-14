@@ -5286,3 +5286,4 @@
 [2026-12-14 07:07:30 UTC] (6f8d0edd) refactor: improve variable naming
 [2026-12-14 07:07:30 UTC] (b89e6fa3) perf: lazy load below-fold sections
 [2026-12-14 07:21:44 UTC] (cf54eeea) docs: update contact information
+[2026-12-14 07:21:44 UTC] (498a7dc9) fix: fix transition timing mismatch
