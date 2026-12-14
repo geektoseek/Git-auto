@@ -5273,3 +5273,4 @@
 [2026-12-14 04:26:20 UTC] (ec1e055d) refactor: move constants to config file
 [2026-12-14 04:26:20 UTC] (bdb485b6) refactor: restructure section layout
 [2026-12-14 05:03:32 UTC] (bc232dc7) refactor: reduce component nesting
+[2026-12-14 05:03:32 UTC] (47df8877) refactor: extract reusable utility
