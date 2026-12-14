@@ -5258,3 +5258,4 @@
 [2026-12-13 07:43:21 UTC] (954039ba) perf: lazy load below-fold sections
 [2026-12-14 00:07:13 UTC] (f8e2e976) docs: clarify installation instructions
 [2026-12-14 00:07:13 UTC] (c1422752) refactor: split large component into smaller parts
+[2026-12-14 01:14:54 UTC] (9bd1f09a) perf: compress background assets
