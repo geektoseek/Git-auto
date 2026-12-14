@@ -5256,3 +5256,4 @@
 [2026-12-13 07:17:53 UTC] (eaa12323) style: reorganize import order
 [2026-12-13 07:17:53 UTC] (72eeba0a) fix: fix transition timing mismatch
 [2026-12-13 07:43:21 UTC] (954039ba) perf: lazy load below-fold sections
+[2026-12-14 00:07:13 UTC] (f8e2e976) docs: clarify installation instructions
