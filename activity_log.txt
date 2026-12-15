@@ -5308,3 +5308,4 @@
 [2026-12-15 09:57:56 UTC] (fef6e035) feat: enhance card component design
 [2026-12-15 10:19:28 UTC] (e2fe411a) chore: update dependencies
 [2026-12-15 10:52:20 UTC] (380085cd) refactor: reduce component nesting
+[2026-12-15 10:52:20 UTC] (b9eddb6a) refactor: extract reusable utility
