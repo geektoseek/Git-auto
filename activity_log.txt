@@ -5303,3 +5303,4 @@
 [2026-12-15 07:44:25 UTC] (d00ea9e6) fix: fix font loading fallback
 [2026-12-15 07:44:25 UTC] (c9b93a9e) perf: cache static asset headers
 [2026-12-15 08:00:50 UTC] (97a60569) docs: improve changelog entries
+[2026-12-15 08:00:50 UTC] (6a4391da) refactor: restructure section layout
