@@ -5291,3 +5291,4 @@
 [2026-12-14 08:38:17 UTC] (0471edf8) chore: update dependencies
 [2026-12-14 08:57:25 UTC] (d98a6c14) docs: update README with setup steps
 [2026-12-15 01:24:05 UTC] (497dcd09) perf: preload critical fonts
+[2026-12-15 03:08:30 UTC] (ae1ca9a6) style: clean up trailing whitespace
