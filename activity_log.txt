@@ -5300,3 +5300,4 @@
 [2026-12-15 06:55:18 UTC] (991f364f) docs: update README with setup steps
 [2026-12-15 06:55:18 UTC] (375f2e7a) fix: resolve button hover state bug
 [2026-12-15 06:55:18 UTC] (cc116dc2) fix: correct broken link in navigation
+[2026-12-15 07:44:25 UTC] (d00ea9e6) fix: fix font loading fallback
