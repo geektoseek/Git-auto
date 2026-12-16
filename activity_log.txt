@@ -5317,3 +5317,4 @@
 [2026-12-15 12:11:09 UTC] (ba89ebdd) perf: improve scroll event throttling
 [2026-12-15 12:11:10 UTC] (94e358eb) perf: defer non-critical scripts
 [2026-12-15 12:40:04 UTC] (fe69ba42) fix: fix transition timing mismatch
+[2026-12-16 00:12:19 UTC] (d31eef5b) feat: add smooth scroll behavior
