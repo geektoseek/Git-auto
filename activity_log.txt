@@ -5333,3 +5333,4 @@
 [2026-12-16 04:29:24 UTC] (64995e0b) chore: bump package version
 [2026-12-16 04:46:42 UTC] (e7de7cbd) feat: add smooth scroll behavior
 [2026-12-16 04:46:42 UTC] (214dd4be) fix: fix font loading fallback
+[2026-12-16 04:46:42 UTC] (cc6d587e) chore: update CI pipeline notes
