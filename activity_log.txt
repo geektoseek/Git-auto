@@ -5335,3 +5335,4 @@
 [2026-12-16 04:46:42 UTC] (214dd4be) fix: fix font loading fallback
 [2026-12-16 04:46:42 UTC] (cc6d587e) chore: update CI pipeline notes
 [2026-12-16 04:52:20 UTC] (369a97e4) feat: add smooth scroll behavior
+[2026-12-16 04:52:20 UTC] (241e845b) perf: preload critical fonts
