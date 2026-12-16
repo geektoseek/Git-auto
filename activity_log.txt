@@ -5326,3 +5326,4 @@
 [2026-12-16 02:13:17 UTC] (15f47368) fix: fix image aspect ratio on Safari
 [2026-12-16 02:46:22 UTC] (e6eba983) style: reorganize import order
 [2026-12-16 02:46:22 UTC] (7b48cd7c) style: reformat CSS variables section
+[2026-12-16 03:02:13 UTC] (6e018408) feat: improve mobile navigation flow
