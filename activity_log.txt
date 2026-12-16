@@ -5341,3 +5341,4 @@
 [2026-12-16 05:09:53 UTC] (7cd3ea9b) style: clean up trailing whitespace
 [2026-12-16 05:51:09 UTC] (6e84ccf0) perf: minify inline SVGs
 [2026-12-16 05:51:09 UTC] (8ae0de18) chore: remove unused imports
+[2026-12-16 06:07:00 UTC] (18be01f1) fix: fix transition timing mismatch
