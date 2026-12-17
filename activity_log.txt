@@ -5365,3 +5365,4 @@
 [2026-12-17 08:03:57 UTC] (e787caa2) chore: remove unused imports
 [2026-12-17 08:55:05 UTC] (b6144ecf) style: align table formatting in docs
 [2026-12-17 08:55:05 UTC] (7d0b1d20) feat: add hover animation effects
+[2026-12-17 09:57:04 UTC] (763638f3) style: reorganize import order
