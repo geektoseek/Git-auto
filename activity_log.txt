@@ -5343,3 +5343,4 @@
 [2026-12-16 05:51:09 UTC] (8ae0de18) chore: remove unused imports
 [2026-12-16 06:07:00 UTC] (18be01f1) fix: fix transition timing mismatch
 [2026-12-16 06:07:00 UTC] (3dc3dd40) fix: fix transition timing mismatch
+[2026-12-17 00:35:41 UTC] (004f091d) refactor: consolidate repeated styles
