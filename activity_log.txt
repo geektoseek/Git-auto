@@ -5347,3 +5347,4 @@
 [2026-12-17 00:58:07 UTC] (17aff2ad) feat: add hover animation effects
 [2026-12-17 00:58:07 UTC] (37860194) chore: sync lockfile
 [2026-12-17 00:58:07 UTC] (44871f7f) feat: improve hero section visuals
+[2026-12-17 01:23:04 UTC] (fa59e9c8) docs: update deployment notes
