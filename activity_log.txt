@@ -5363,3 +5363,4 @@
 [2026-12-17 07:21:55 UTC] (778886dc) feat: add responsive layout improvements
 [2026-12-17 07:21:55 UTC] (b17c93ec) chore: bump package version
 [2026-12-17 08:03:57 UTC] (e787caa2) chore: remove unused imports
+[2026-12-17 08:55:05 UTC] (b6144ecf) style: align table formatting in docs
