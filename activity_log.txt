@@ -5346,3 +5346,4 @@
 [2026-12-17 00:35:41 UTC] (004f091d) refactor: consolidate repeated styles
 [2026-12-17 00:58:07 UTC] (17aff2ad) feat: add hover animation effects
 [2026-12-17 00:58:07 UTC] (37860194) chore: sync lockfile
+[2026-12-17 00:58:07 UTC] (44871f7f) feat: improve hero section visuals
