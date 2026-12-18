@@ -5372,3 +5372,4 @@
 [2026-12-17 11:15:41 UTC] (b9c707da) chore: add editor config settings
 [2026-12-17 11:51:57 UTC] (3f574bb4) fix: patch overflow on small screens
 [2026-12-18 00:57:30 UTC] (8e578d55) perf: defer non-critical scripts
+[2026-12-18 00:57:30 UTC] (fc080e1b) refactor: optimize asset references
