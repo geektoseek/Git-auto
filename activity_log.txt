@@ -5394,3 +5394,4 @@
 [2026-12-18 10:27:46 UTC] (6e7fc79a) style: improve code readability
 [2026-12-18 10:27:46 UTC] (229f7973) feat: add new section styles
 [2026-12-18 10:48:39 UTC] (24123ee3) chore: reorganize folder structure
+[2026-12-18 10:48:39 UTC] (6977051f) refactor: clean up legacy code
