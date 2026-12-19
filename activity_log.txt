@@ -5422,3 +5422,4 @@
 [2026-12-19 10:19:32 UTC] (5392ccd2) docs: clarify installation instructions
 [2026-12-19 10:19:32 UTC] (a1070f20) perf: improve scroll event throttling
 [2026-12-19 10:56:59 UTC] (875f7b10) chore: add editor config settings
+[2026-12-19 11:54:52 UTC] (3657b08b) refactor: optimize asset references
