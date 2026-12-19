@@ -5401,3 +5401,4 @@
 [2026-12-18 11:32:38 UTC] (7da834a6) perf: compress background assets
 [2026-12-18 12:32:36 UTC] (c434b16e) refactor: optimize asset references
 [2026-12-19 00:52:15 UTC] (5ae4a8a6) refactor: optimize asset references
+[2026-12-19 01:19:56 UTC] (a8562930) style: reorganize import order
