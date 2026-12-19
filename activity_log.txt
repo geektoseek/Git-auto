@@ -5419,3 +5419,4 @@
 [2026-12-19 08:39:43 UTC] (56e19c52) refactor: move constants to config file
 [2026-12-19 09:18:28 UTC] (21a5ed78) refactor: improve variable naming
 [2026-12-19 09:57:27 UTC] (bfddb1d6) chore: bump package version
+[2026-12-19 10:19:32 UTC] (5392ccd2) docs: clarify installation instructions
