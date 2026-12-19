@@ -5421,3 +5421,4 @@
 [2026-12-19 09:57:27 UTC] (bfddb1d6) chore: bump package version
 [2026-12-19 10:19:32 UTC] (5392ccd2) docs: clarify installation instructions
 [2026-12-19 10:19:32 UTC] (a1070f20) perf: improve scroll event throttling
+[2026-12-19 10:56:59 UTC] (875f7b10) chore: add editor config settings
