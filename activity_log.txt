@@ -5413,3 +5413,4 @@
 [2026-12-19 06:23:55 UTC] (ac22d760) style: adjust line breaks in components
 [2026-12-19 06:23:55 UTC] (d010d1de) refactor: split large component into smaller parts
 [2026-12-19 06:23:55 UTC] (63ccea8a) style: reorganize import order
+[2026-12-19 07:28:58 UTC] (a9d0bd26) docs: clarify installation instructions
