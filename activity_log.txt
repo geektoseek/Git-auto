@@ -5404,3 +5404,4 @@
 [2026-12-19 01:19:56 UTC] (a8562930) style: reorganize import order
 [2026-12-19 01:19:56 UTC] (2c7e2105) fix: correct z-index layering issue
 [2026-12-19 01:55:37 UTC] (91977ff7) chore: update CI pipeline notes
+[2026-12-19 01:55:37 UTC] (45089a55) feat: improve hero section visuals
