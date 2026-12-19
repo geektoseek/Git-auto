@@ -5416,3 +5416,4 @@
 [2026-12-19 07:28:58 UTC] (a9d0bd26) docs: clarify installation instructions
 [2026-12-19 08:39:43 UTC] (91d4f2b0) chore: clean up build artifacts
 [2026-12-19 08:39:43 UTC] (a4392361) fix: fix transition timing mismatch
+[2026-12-19 08:39:43 UTC] (56e19c52) refactor: move constants to config file
