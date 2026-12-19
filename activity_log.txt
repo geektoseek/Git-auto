@@ -5412,3 +5412,4 @@
 [2026-12-19 05:44:53 UTC] (b76f8715) style: reformat CSS variables section
 [2026-12-19 06:23:55 UTC] (ac22d760) style: adjust line breaks in components
 [2026-12-19 06:23:55 UTC] (d010d1de) refactor: split large component into smaller parts
+[2026-12-19 06:23:55 UTC] (63ccea8a) style: reorganize import order
