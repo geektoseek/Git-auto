@@ -5455,3 +5455,4 @@
 [2026-12-20 14:49:24 UTC] (724ae52d) chore: reorganize folder structure
 [2026-12-20 15:23:38 UTC] (0548bd82) fix: resolve alignment issue on mobile
 [2026-12-20 15:23:38 UTC] (d6d0500a) chore: update .gitignore entries
+[2026-12-20 15:23:38 UTC] (d01ae52f) docs: update tech stack references
