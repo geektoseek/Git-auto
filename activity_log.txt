@@ -5452,3 +5452,4 @@
 [2026-12-20 14:24:27 UTC] (4aaf33a7) fix: fix transition timing mismatch
 [2026-12-20 14:24:27 UTC] (e1b826c2) style: apply consistent naming convention
 [2026-12-20 14:49:24 UTC] (ed190317) style: improve code readability
+[2026-12-20 14:49:24 UTC] (724ae52d) chore: reorganize folder structure
