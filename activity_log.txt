@@ -5431,3 +5431,4 @@
 [2026-12-20 04:43:55 UTC] (7b62a575) docs: improve component documentation
 [2026-12-20 04:43:55 UTC] (e322e65b) feat: add responsive layout improvements
 [2026-12-20 05:40:45 UTC] (09b67e53) docs: add usage examples
+[2026-12-20 05:40:45 UTC] (8a02afa8) perf: preload critical fonts
