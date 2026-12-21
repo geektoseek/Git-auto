@@ -5474,3 +5474,4 @@
 [2026-12-21 07:20:31 UTC] (859d7183) refactor: split large component into smaller parts
 [2026-12-21 08:25:19 UTC] (83555485) feat: improve hero section visuals
 [2026-12-21 08:25:19 UTC] (ac280787) docs: update contact information
+[2026-12-21 09:44:31 UTC] (72a6dc46) docs: add project structure notes
