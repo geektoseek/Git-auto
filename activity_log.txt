@@ -5466,3 +5466,4 @@
 [2026-12-21 01:17:15 UTC] (f94a7461) perf: compress background assets
 [2026-12-21 01:52:28 UTC] (78180892) perf: reduce bundle size
 [2026-12-21 01:52:28 UTC] (5bb413eb) docs: update README with setup steps
+[2026-12-21 05:15:11 UTC] (0c123a69) style: normalize quote style
