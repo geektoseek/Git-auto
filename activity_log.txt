@@ -5462,3 +5462,4 @@
 [2026-12-21 00:39:56 UTC] (862fcd83) style: apply consistent naming convention
 [2026-12-21 00:39:56 UTC] (8ce95c7d) style: apply consistent naming convention
 [2026-12-21 01:17:15 UTC] (c207e320) chore: remove unused imports
+[2026-12-21 01:17:15 UTC] (33c388d1) docs: update README with setup steps
