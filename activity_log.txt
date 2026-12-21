@@ -5471,3 +5471,4 @@
 [2026-12-21 06:22:16 UTC] (bb06f1ae) docs: update contact information
 [2026-12-21 07:20:31 UTC] (0b01b6bd) fix: patch scroll position reset
 [2026-12-21 07:20:31 UTC] (ddd19d77) docs: update README with setup steps
+[2026-12-21 07:20:31 UTC] (859d7183) refactor: split large component into smaller parts
