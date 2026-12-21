@@ -5476,3 +5476,4 @@
 [2026-12-21 08:25:19 UTC] (ac280787) docs: update contact information
 [2026-12-21 09:44:31 UTC] (72a6dc46) docs: add project structure notes
 [2026-12-21 09:44:31 UTC] (d93b4af8) perf: compress background assets
+[2026-12-21 10:42:46 UTC] (8f2c3e7e) refactor: clean up legacy code
