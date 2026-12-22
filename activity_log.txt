@@ -5489,3 +5489,4 @@
 [2026-12-22 00:01:18 UTC] (fbc32308) refactor: simplify component logic
 [2026-12-22 00:59:17 UTC] (278081d4) fix: fix transition timing mismatch
 [2026-12-22 00:59:17 UTC] (437cc811) docs: improve component documentation
+[2026-12-22 00:59:17 UTC] (bbe85f75) feat: add smooth scroll behavior
