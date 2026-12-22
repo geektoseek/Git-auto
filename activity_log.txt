@@ -5496,3 +5496,4 @@
 [2026-12-22 02:03:16 UTC] (9209d3d8) docs: improve component documentation
 [2026-12-22 02:03:16 UTC] (0ad696a7) fix: resolve CSS specificity conflict
 [2026-12-22 02:03:16 UTC] (301646b0) feat: improve hero section visuals
+[2026-12-22 02:25:35 UTC] (8ecd3718) docs: clarify installation instructions
