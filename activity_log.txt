@@ -5491,3 +5491,4 @@
 [2026-12-22 00:59:17 UTC] (437cc811) docs: improve component documentation
 [2026-12-22 00:59:17 UTC] (bbe85f75) feat: add smooth scroll behavior
 [2026-12-22 01:39:34 UTC] (65083f01) perf: reduce bundle size
+[2026-12-22 01:39:34 UTC] (8e157a68) docs: update README with setup steps
