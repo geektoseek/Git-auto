@@ -5493,3 +5493,4 @@
 [2026-12-22 01:39:34 UTC] (65083f01) perf: reduce bundle size
 [2026-12-22 01:39:34 UTC] (8e157a68) docs: update README with setup steps
 [2026-12-22 01:39:34 UTC] (858bd098) perf: minify inline SVGs
+[2026-12-22 02:03:16 UTC] (9209d3d8) docs: improve component documentation
