@@ -5501,3 +5501,4 @@
 [2026-12-22 03:20:18 UTC] (1eda99f8) chore: sync lockfile
 [2026-12-22 03:42:59 UTC] (b221b8c1) docs: improve changelog entries
 [2026-12-22 06:31:04 UTC] (aeedbb36) fix: correct broken link in navigation
+[2026-12-22 06:31:04 UTC] (adc781dd) chore: add editor config settings
