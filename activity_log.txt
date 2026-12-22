@@ -5487,3 +5487,4 @@
 [2026-12-22 00:01:17 UTC] (00053eb3) perf: cache static asset headers
 [2026-12-22 00:01:17 UTC] (ec6b24fc) feat: improve hero section visuals
 [2026-12-22 00:01:18 UTC] (fbc32308) refactor: simplify component logic
+[2026-12-22 00:59:17 UTC] (278081d4) fix: fix transition timing mismatch
