@@ -5519,3 +5519,4 @@
 [2026-12-23 02:24:31 UTC] (179be46a) chore: sync lockfile
 [2026-12-23 03:08:30 UTC] (50d6948b) feat: add hover animation effects
 [2026-12-23 03:08:30 UTC] (5cebe8c1) feat: add hover animation effects
+[2026-12-23 03:08:30 UTC] (332c811d) fix: patch scroll position reset
