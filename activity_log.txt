@@ -5514,3 +5514,4 @@
 [2026-12-23 00:47:27 UTC] (57953dc6) chore: reorganize folder structure
 [2026-12-23 01:41:54 UTC] (b565315a) chore: update dependencies
 [2026-12-23 01:41:54 UTC] (0f53d50f) perf: compress background assets
+[2026-12-23 01:41:54 UTC] (fb906022) docs: improve component documentation
