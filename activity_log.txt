@@ -5511,3 +5511,4 @@
 [2026-12-22 10:21:17 UTC] (b6f41ca2) fix: patch scroll position reset
 [2026-12-23 00:21:44 UTC] (9a41dcd9) feat: add responsive layout improvements
 [2026-12-23 00:21:44 UTC] (a636ce24) fix: fix transition timing mismatch
+[2026-12-23 00:47:27 UTC] (57953dc6) chore: reorganize folder structure
