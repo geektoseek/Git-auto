@@ -5524,3 +5524,4 @@
 [2026-12-23 05:47:46 UTC] (72d6e6a6) refactor: reduce component nesting
 [2026-12-23 06:34:22 UTC] (b80b8486) style: reformat CSS variables section
 [2026-12-23 06:34:22 UTC] (db92a6d3) docs: add project structure notes
+[2026-12-23 07:19:47 UTC] (7ee49fc3) refactor: optimize asset references
