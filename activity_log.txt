@@ -5536,3 +5536,4 @@
 [2026-12-23 11:50:43 UTC] (a12ea3fe) docs: clarify installation instructions
 [2026-12-23 12:36:13 UTC] (e2ec111f) docs: add usage examples
 [2026-12-23 12:36:13 UTC] (90aebce9) refactor: restructure section layout
+[2026-12-23 12:36:13 UTC] (5a69ecf9) fix: resolve button hover state bug
