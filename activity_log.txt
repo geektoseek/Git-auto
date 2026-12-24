@@ -5563,3 +5563,4 @@
 [2026-12-24 10:29:38 UTC] (369b4326) style: align table formatting in docs
 [2026-12-24 11:20:46 UTC] (5c995088) fix: resolve CSS specificity conflict
 [2026-12-24 11:20:46 UTC] (673fbfe6) refactor: consolidate repeated styles
+[2026-12-24 11:20:46 UTC] (5eb7d1a5) docs: update contact information
