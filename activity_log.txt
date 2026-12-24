@@ -5549,3 +5549,4 @@
 [2026-12-24 03:01:24 UTC] (38dbedf4) feat: add smooth scroll behavior
 [2026-12-24 03:01:24 UTC] (1e8bbe0d) style: apply consistent naming convention
 [2026-12-24 05:51:43 UTC] (5b4542a1) perf: optimize image loading strategy
+[2026-12-24 06:45:39 UTC] (54027862) fix: resolve CSS specificity conflict
