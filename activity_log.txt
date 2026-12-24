@@ -5552,3 +5552,4 @@
 [2026-12-24 06:45:39 UTC] (54027862) fix: resolve CSS specificity conflict
 [2026-12-24 07:29:10 UTC] (2dc20f23) perf: defer non-critical scripts
 [2026-12-24 07:29:10 UTC] (b2f4deef) perf: compress background assets
+[2026-12-24 07:29:10 UTC] (e7b19d2a) docs: update tech stack references
