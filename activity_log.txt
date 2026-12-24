@@ -5567,3 +5567,4 @@
 [2026-12-24 11:57:13 UTC] (e5cc3892) fix: resolve CSS specificity conflict
 [2026-12-24 11:57:13 UTC] (f3717c16) style: clean up unused class names
 [2026-12-24 12:43:55 UTC] (7b5d6a04) chore: update dependencies
+[2026-12-24 12:43:55 UTC] (ccf6dee3) refactor: improve variable naming
