@@ -5560,3 +5560,4 @@
 [2026-12-24 09:27:14 UTC] (c6f791cc) fix: patch overflow on small screens
 [2026-12-24 09:27:14 UTC] (9a3a1e74) perf: cache static asset headers
 [2026-12-24 10:29:38 UTC] (f290e4ff) refactor: consolidate repeated styles
+[2026-12-24 10:29:38 UTC] (369b4326) style: align table formatting in docs
