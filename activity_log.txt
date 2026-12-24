@@ -5565,3 +5565,4 @@
 [2026-12-24 11:20:46 UTC] (673fbfe6) refactor: consolidate repeated styles
 [2026-12-24 11:20:46 UTC] (5eb7d1a5) docs: update contact information
 [2026-12-24 11:57:13 UTC] (e5cc3892) fix: resolve CSS specificity conflict
+[2026-12-24 11:57:13 UTC] (f3717c16) style: clean up unused class names
