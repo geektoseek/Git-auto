@@ -5553,3 +5553,4 @@
 [2026-12-24 07:29:10 UTC] (2dc20f23) perf: defer non-critical scripts
 [2026-12-24 07:29:10 UTC] (b2f4deef) perf: compress background assets
 [2026-12-24 07:29:10 UTC] (e7b19d2a) docs: update tech stack references
+[2026-12-24 08:19:07 UTC] (0e3df2a3) docs: update deployment notes
