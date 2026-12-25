@@ -5573,3 +5573,4 @@
 [2026-12-24 14:37:23 UTC] (861c6373) refactor: reduce component nesting
 [2026-12-25 00:04:40 UTC] (2b360fc2) docs: add usage examples
 [2026-12-25 00:51:54 UTC] (ce39d52a) feat: improve mobile navigation flow
+[2026-12-25 00:51:54 UTC] (ca965c16) chore: update CI pipeline notes
