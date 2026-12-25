@@ -5589,3 +5589,4 @@
 [2026-12-25 08:36:07 UTC] (ab6b7d3b) style: clean up unused class names
 [2026-12-25 09:32:58 UTC] (17530504) style: clean up unused class names
 [2026-12-25 09:32:58 UTC] (2f04c634) fix: correct z-index layering issue
+[2026-12-25 10:40:39 UTC] (ea619a34) perf: reduce animation repaints
