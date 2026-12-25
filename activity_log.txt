@@ -5600,3 +5600,4 @@
 [2026-12-25 13:35:12 UTC] (8125a241) fix: resolve button hover state bug
 [2026-12-25 14:29:43 UTC] (e9d65344) feat: add smooth scroll behavior
 [2026-12-25 14:29:43 UTC] (c2b9e2be) chore: refresh environment config
+[2026-12-25 14:57:53 UTC] (43e08c98) fix: correct broken link in navigation
