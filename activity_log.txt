@@ -5580,3 +5580,4 @@
 [2026-12-25 02:36:10 UTC] (6393ab3f) feat: add smooth scroll behavior
 [2026-12-25 02:36:10 UTC] (b1cc86a0) style: align table formatting in docs
 [2026-12-25 02:54:51 UTC] (f8398559) refactor: restructure section layout
+[2026-12-25 05:42:47 UTC] (dc233e66) docs: improve component documentation
