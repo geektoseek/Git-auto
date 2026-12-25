@@ -5582,3 +5582,4 @@
 [2026-12-25 02:54:51 UTC] (f8398559) refactor: restructure section layout
 [2026-12-25 05:42:47 UTC] (dc233e66) docs: improve component documentation
 [2026-12-25 07:00:43 UTC] (83d71d9b) docs: update deployment notes
+[2026-12-25 07:00:44 UTC] (0b060ad4) refactor: move constants to config file
