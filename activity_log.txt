@@ -5597,3 +5597,4 @@
 [2026-12-25 12:31:41 UTC] (636c0fa8) docs: add inline code comments
 [2026-12-25 12:31:41 UTC] (76d69837) refactor: clean up legacy code
 [2026-12-25 13:35:12 UTC] (db14cf3c) chore: refresh environment config
+[2026-12-25 13:35:12 UTC] (8125a241) fix: resolve button hover state bug
