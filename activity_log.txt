@@ -5586,3 +5586,4 @@
 [2026-12-25 07:43:15 UTC] (0c21333e) docs: update deployment notes
 [2026-12-25 07:43:15 UTC] (3ad2065a) perf: cache static asset headers
 [2026-12-25 07:43:15 UTC] (6cdc2d92) perf: minify inline SVGs
+[2026-12-25 08:36:07 UTC] (ab6b7d3b) style: clean up unused class names
