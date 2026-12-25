@@ -5592,3 +5592,4 @@
 [2026-12-25 10:40:39 UTC] (ea619a34) perf: reduce animation repaints
 [2026-12-25 10:40:39 UTC] (047c2ebe) refactor: consolidate repeated styles
 [2026-12-25 11:26:39 UTC] (e28b1577) perf: reduce animation repaints
+[2026-12-25 11:48:27 UTC] (1c605b4e) fix: fix font loading fallback
