@@ -5598,3 +5598,4 @@
 [2026-12-25 12:31:41 UTC] (76d69837) refactor: clean up legacy code
 [2026-12-25 13:35:12 UTC] (db14cf3c) chore: refresh environment config
 [2026-12-25 13:35:12 UTC] (8125a241) fix: resolve button hover state bug
+[2026-12-25 14:29:43 UTC] (e9d65344) feat: add smooth scroll behavior
