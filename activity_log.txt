@@ -5584,3 +5584,4 @@
 [2026-12-25 07:00:43 UTC] (83d71d9b) docs: update deployment notes
 [2026-12-25 07:00:44 UTC] (0b060ad4) refactor: move constants to config file
 [2026-12-25 07:43:15 UTC] (0c21333e) docs: update deployment notes
+[2026-12-25 07:43:15 UTC] (3ad2065a) perf: cache static asset headers
