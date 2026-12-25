@@ -5594,3 +5594,4 @@
 [2026-12-25 11:26:39 UTC] (e28b1577) perf: reduce animation repaints
 [2026-12-25 11:48:27 UTC] (1c605b4e) fix: fix font loading fallback
 [2026-12-25 11:48:27 UTC] (9e482f1f) feat: add smooth scroll behavior
+[2026-12-25 12:31:41 UTC] (636c0fa8) docs: add inline code comments
