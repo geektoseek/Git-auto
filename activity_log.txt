@@ -5622,3 +5622,4 @@
 [2026-12-26 10:08:23 UTC] (1f39b62b) feat: enhance UI component structure
 [2026-12-26 10:53:57 UTC] (cced41a8) refactor: simplify component logic
 [2026-12-26 10:53:57 UTC] (16126737) docs: improve changelog entries
+[2026-12-26 10:53:58 UTC] (88a298f3) style: adjust line breaks in components
