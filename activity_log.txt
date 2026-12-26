@@ -5634,3 +5634,4 @@
 [2026-12-26 14:20:26 UTC] (f0dbb12c) docs: update tech stack references
 [2026-12-26 14:51:23 UTC] (b8b0d895) docs: improve changelog entries
 [2026-12-26 14:51:23 UTC] (f928e545) feat: enhance card component design
+[2026-12-26 15:15:31 UTC] (29fbd278) chore: remove unused imports
