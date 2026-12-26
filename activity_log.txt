@@ -5625,3 +5625,4 @@
 [2026-12-26 10:53:58 UTC] (88a298f3) style: adjust line breaks in components
 [2026-12-26 11:17:02 UTC] (241f875e) docs: add inline code comments
 [2026-12-26 11:17:02 UTC] (fdb7d75d) chore: update dependencies
+[2026-12-26 11:17:02 UTC] (42597b7c) refactor: consolidate repeated styles
