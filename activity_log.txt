@@ -5628,3 +5628,4 @@
 [2026-12-26 11:17:02 UTC] (42597b7c) refactor: consolidate repeated styles
 [2026-12-26 11:53:07 UTC] (643bc303) fix: fix image aspect ratio on Safari
 [2026-12-26 11:53:07 UTC] (5da75442) perf: optimize image loading strategy
+[2026-12-26 12:52:34 UTC] (b5d4578c) chore: sync lockfile
