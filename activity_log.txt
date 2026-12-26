@@ -5632,3 +5632,4 @@
 [2026-12-26 12:52:34 UTC] (0f2395e6) style: reformat CSS variables section
 [2026-12-26 13:56:32 UTC] (28136889) refactor: extract reusable utility
 [2026-12-26 14:20:26 UTC] (f0dbb12c) docs: update tech stack references
+[2026-12-26 14:51:23 UTC] (b8b0d895) docs: improve changelog entries
