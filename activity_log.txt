@@ -5617,3 +5617,4 @@
 [2026-12-26 07:20:43 UTC] (8edd8ce0) refactor: optimize asset references
 [2026-12-26 07:20:43 UTC] (226fb36d) chore: update .gitignore entries
 [2026-12-26 08:10:58 UTC] (770bcf5d) style: clean up unused class names
+[2026-12-26 08:10:58 UTC] (41ec5893) perf: reduce animation repaints
