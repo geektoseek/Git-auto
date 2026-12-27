@@ -5658,3 +5658,4 @@
 [2026-12-27 10:23:38 UTC] (2b34b084) feat: improve hero section visuals
 [2026-12-27 11:03:45 UTC] (84564995) perf: improve scroll event throttling
 [2026-12-27 11:03:45 UTC] (0f94c357) perf: reduce animation repaints
+[2026-12-27 11:27:17 UTC] (93330646) perf: defer non-critical scripts
