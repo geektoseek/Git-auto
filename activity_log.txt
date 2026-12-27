@@ -5648,3 +5648,4 @@
 [2026-12-27 05:28:25 UTC] (f1eb1ad5) refactor: split large component into smaller parts
 [2026-12-27 05:28:25 UTC] (3fa6334a) docs: update deployment notes
 [2026-12-27 06:36:45 UTC] (e6d9ff22) fix: resolve CSS specificity conflict
+[2026-12-27 06:36:45 UTC] (e27e2fc4) docs: update tech stack references
