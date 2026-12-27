@@ -5640,3 +5640,4 @@
 [2026-12-27 01:00:09 UTC] (f91a46e6) style: improve code readability
 [2026-12-27 01:00:09 UTC] (e7e8f1d4) docs: update contact information
 [2026-12-27 01:31:41 UTC] (f3fec549) fix: resolve CSS specificity conflict
+[2026-12-27 01:31:41 UTC] (77dd67c9) fix: fix font loading fallback
