@@ -5636,3 +5636,4 @@
 [2026-12-26 14:51:23 UTC] (f928e545) feat: enhance card component design
 [2026-12-26 15:15:31 UTC] (29fbd278) chore: remove unused imports
 [2026-12-26 15:15:31 UTC] (d1e510eb) perf: optimize image loading strategy
+[2026-12-27 00:08:20 UTC] (6fe7c3bb) docs: update deployment notes
