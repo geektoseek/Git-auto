@@ -5656,3 +5656,4 @@
 [2026-12-27 09:29:30 UTC] (5ddd56d5) refactor: reduce component nesting
 [2026-12-27 10:23:38 UTC] (f2a864cc) perf: improve scroll event throttling
 [2026-12-27 10:23:38 UTC] (2b34b084) feat: improve hero section visuals
+[2026-12-27 11:03:45 UTC] (84564995) perf: improve scroll event throttling
