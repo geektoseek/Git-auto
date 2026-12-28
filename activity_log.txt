@@ -5672,3 +5672,4 @@
 [2026-12-28 02:10:14 UTC] (b3d1ba57) chore: add editor config settings
 [2026-12-28 02:42:01 UTC] (7683c2ef) feat: add footer link updates
 [2026-12-28 02:42:01 UTC] (8422f2fc) fix: correct z-index layering issue
+[2026-12-28 05:57:54 UTC] (bcc4c59c) docs: add project structure notes
