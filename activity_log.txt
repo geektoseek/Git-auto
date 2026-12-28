@@ -5664,3 +5664,4 @@
 [2026-12-27 13:02:28 UTC] (10e61eeb) style: reformat CSS variables section
 [2026-12-27 14:11:09 UTC] (96010451) style: adjust line breaks in components
 [2026-12-28 00:18:51 UTC] (1b4b9148) fix: resolve alignment issue on mobile
+[2026-12-28 00:18:51 UTC] (dd9624ac) fix: fix transition timing mismatch
