@@ -5666,3 +5666,4 @@
 [2026-12-28 00:18:51 UTC] (1b4b9148) fix: resolve alignment issue on mobile
 [2026-12-28 00:18:51 UTC] (dd9624ac) fix: fix transition timing mismatch
 [2026-12-28 00:18:51 UTC] (86624879) feat: add footer link updates
+[2026-12-28 01:37:04 UTC] (47c37ce9) docs: improve changelog entries
