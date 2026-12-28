@@ -5691,3 +5691,4 @@
 [2026-12-28 16:24:31 UTC] (8ae83b0c) style: improve code readability
 [2026-12-28 16:24:31 UTC] (2c1ef2d4) refactor: extract reusable utility
 [2026-12-28 16:24:31 UTC] (25d2e857) feat: improve hero section visuals
+[2026-12-28 17:28:19 UTC] (8d7b0caa) chore: add editor config settings
