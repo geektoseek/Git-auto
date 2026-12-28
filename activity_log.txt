@@ -5671,3 +5671,4 @@
 [2026-12-28 02:10:14 UTC] (4a803ae8) style: adjust line breaks in components
 [2026-12-28 02:10:14 UTC] (b3d1ba57) chore: add editor config settings
 [2026-12-28 02:42:01 UTC] (7683c2ef) feat: add footer link updates
+[2026-12-28 02:42:01 UTC] (8422f2fc) fix: correct z-index layering issue
