@@ -5665,3 +5665,4 @@
 [2026-12-27 14:11:09 UTC] (96010451) style: adjust line breaks in components
 [2026-12-28 00:18:51 UTC] (1b4b9148) fix: resolve alignment issue on mobile
 [2026-12-28 00:18:51 UTC] (dd9624ac) fix: fix transition timing mismatch
+[2026-12-28 00:18:51 UTC] (86624879) feat: add footer link updates
