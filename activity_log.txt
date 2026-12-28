@@ -5669,3 +5669,4 @@
 [2026-12-28 01:37:04 UTC] (47c37ce9) docs: improve changelog entries
 [2026-12-28 01:37:04 UTC] (2aff6c9b) fix: resolve alignment issue on mobile
 [2026-12-28 02:10:14 UTC] (4a803ae8) style: adjust line breaks in components
+[2026-12-28 02:10:14 UTC] (b3d1ba57) chore: add editor config settings
