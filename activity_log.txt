@@ -5712,3 +5712,4 @@
 [2026-12-29 03:15:46 UTC] (d018e196) fix: fix font loading fallback
 [2026-12-29 03:57:14 UTC] (dcf367a8) feat: add footer link updates
 [2026-12-29 04:13:35 UTC] (3445c20b) chore: reorganize folder structure
+[2026-12-29 04:13:35 UTC] (3bd74f70) docs: improve changelog entries
