@@ -5704,3 +5704,4 @@
 [2026-12-29 02:04:28 UTC] (4f6a476b) docs: clarify installation instructions
 [2026-12-29 02:04:28 UTC] (38fbc408) chore: update CI pipeline notes
 [2026-12-29 02:04:28 UTC] (4cc66a25) chore: refresh environment config
+[2026-12-29 02:31:18 UTC] (37f7af6b) chore: update .gitignore entries
