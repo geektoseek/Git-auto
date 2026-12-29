@@ -5701,3 +5701,4 @@
 [2026-12-29 01:28:12 UTC] (83420a19) refactor: improve variable naming
 [2026-12-29 01:28:12 UTC] (d8e7de47) chore: add editor config settings
 [2026-12-29 01:28:12 UTC] (bc1b685d) fix: correct broken link in navigation
+[2026-12-29 02:04:28 UTC] (4f6a476b) docs: clarify installation instructions
