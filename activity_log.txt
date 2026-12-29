@@ -5717,3 +5717,4 @@
 [2026-12-29 06:55:22 UTC] (bf07790f) refactor: reduce component nesting
 [2026-12-29 06:55:22 UTC] (2fed0fb6) docs: add inline code comments
 [2026-12-29 07:41:31 UTC] (757dd3c7) perf: preload critical fonts
+[2026-12-29 07:41:31 UTC] (5380ea64) fix: fix image aspect ratio on Safari
