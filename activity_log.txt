@@ -5718,3 +5718,4 @@
 [2026-12-29 06:55:22 UTC] (2fed0fb6) docs: add inline code comments
 [2026-12-29 07:41:31 UTC] (757dd3c7) perf: preload critical fonts
 [2026-12-29 07:41:31 UTC] (5380ea64) fix: fix image aspect ratio on Safari
+[2026-12-29 08:24:23 UTC] (a4edae0c) docs: update deployment notes
