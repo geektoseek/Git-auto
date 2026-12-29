@@ -5720,3 +5720,4 @@
 [2026-12-29 07:41:31 UTC] (5380ea64) fix: fix image aspect ratio on Safari
 [2026-12-29 08:24:23 UTC] (a4edae0c) docs: update deployment notes
 [2026-12-29 08:24:23 UTC] (02893b95) feat: implement dynamic content loading
+[2026-12-29 09:07:16 UTC] (b8f62294) docs: clarify installation instructions
