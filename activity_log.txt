@@ -5710,3 +5710,4 @@
 [2026-12-29 02:54:34 UTC] (9574627f) docs: improve changelog entries
 [2026-12-29 02:54:34 UTC] (e6e9e731) style: reformat CSS variables section
 [2026-12-29 03:15:46 UTC] (d018e196) fix: fix font loading fallback
+[2026-12-29 03:57:14 UTC] (dcf367a8) feat: add footer link updates
