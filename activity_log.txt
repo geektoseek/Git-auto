@@ -5706,3 +5706,4 @@
 [2026-12-29 02:04:28 UTC] (4cc66a25) chore: refresh environment config
 [2026-12-29 02:31:18 UTC] (37f7af6b) chore: update .gitignore entries
 [2026-12-29 02:31:18 UTC] (6e07e728) fix: fix image aspect ratio on Safari
+[2026-12-29 02:31:18 UTC] (38121182) refactor: split large component into smaller parts
