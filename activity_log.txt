@@ -5723,3 +5723,4 @@
 [2026-12-29 09:07:16 UTC] (b8f62294) docs: clarify installation instructions
 [2026-12-29 09:07:16 UTC] (8ba3cde2) chore: sync lockfile
 [2026-12-29 09:07:16 UTC] (264b04cd) docs: update tech stack references
+[2026-12-29 10:04:17 UTC] (b8f7b09a) docs: improve component documentation
