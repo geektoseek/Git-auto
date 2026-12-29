@@ -5697,3 +5697,4 @@
 [2026-12-29 00:37:29 UTC] (c38ad605) docs: update tech stack references
 [2026-12-29 00:52:11 UTC] (225a9563) fix: fix font loading fallback
 [2026-12-29 00:52:11 UTC] (5273376b) refactor: restructure section layout
+[2026-12-29 01:12:00 UTC] (1911e485) refactor: extract reusable utility
