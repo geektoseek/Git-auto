@@ -5734,3 +5734,4 @@
 [2026-12-30 02:43:13 UTC] (d21793a7) docs: update README with setup steps
 [2026-12-30 02:43:13 UTC] (200bb1d3) docs: add usage examples
 [2026-12-30 02:43:13 UTC] (db97343a) docs: update deployment notes
+[2026-12-30 03:16:42 UTC] (4a7b1be7) refactor: extract reusable utility
