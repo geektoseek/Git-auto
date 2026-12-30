@@ -5733,3 +5733,4 @@
 [2026-12-30 02:09:29 UTC] (5954b246) fix: correct z-index layering issue
 [2026-12-30 02:43:13 UTC] (d21793a7) docs: update README with setup steps
 [2026-12-30 02:43:13 UTC] (200bb1d3) docs: add usage examples
+[2026-12-30 02:43:13 UTC] (db97343a) docs: update deployment notes
