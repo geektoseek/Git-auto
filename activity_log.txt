@@ -5745,3 +5745,4 @@
 [2026-12-30 08:59:15 UTC] (8e09a33a) refactor: split large component into smaller parts
 [2026-12-30 09:55:46 UTC] (37abc1f2) style: reformat CSS variables section
 [2026-12-30 09:55:46 UTC] (e05980e1) perf: defer non-critical scripts
+[2026-12-30 09:55:46 UTC] (af1b2d23) fix: correct z-index layering issue
