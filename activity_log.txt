@@ -5749,3 +5749,4 @@
 [2026-12-30 10:50:42 UTC] (e2c142d2) docs: update tech stack references
 [2026-12-30 10:50:42 UTC] (731b6b82) perf: minify inline SVGs
 [2026-12-30 10:50:42 UTC] (2a021c4f) docs: update contact information
+[2026-12-30 11:44:59 UTC] (c68a8866) feat: add smooth scroll behavior
