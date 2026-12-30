@@ -5740,3 +5740,4 @@
 [2026-12-30 05:58:35 UTC] (d8bf2202) perf: lazy load below-fold sections
 [2026-12-30 07:20:34 UTC] (b4a2871d) perf: lazy load below-fold sections
 [2026-12-30 07:59:19 UTC] (957a3d63) docs: improve changelog entries
+[2026-12-30 07:59:19 UTC] (07b69945) fix: correct z-index layering issue
