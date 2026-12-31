@@ -5772,3 +5772,4 @@
 [2026-12-31 02:45:14 UTC] (600035a8) feat: implement dynamic content loading
 [2026-12-31 03:28:30 UTC] (6b9cfed9) fix: resolve CSS specificity conflict
 [2026-12-31 03:28:30 UTC] (fc029966) docs: improve changelog entries
+[2026-12-31 03:28:30 UTC] (f0ab52a8) feat: improve mobile navigation flow
