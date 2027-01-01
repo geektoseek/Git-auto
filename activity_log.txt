@@ -5817,3 +5817,4 @@
 [2027-01-01 15:33:13 UTC] (1ac87f2e) docs: add project structure notes
 [2027-01-01 15:56:46 UTC] (2b0b89a2) fix: resolve alignment issue on mobile
 [2027-01-01 15:56:46 UTC] (f403e76b) style: reorganize import order
+[2027-01-01 15:56:46 UTC] (1684396f) refactor: move constants to config file
