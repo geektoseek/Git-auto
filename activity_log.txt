@@ -5801,3 +5801,4 @@
 [2027-01-01 07:40:11 UTC] (780b6d23) fix: resolve alignment issue on mobile
 [2027-01-01 07:40:11 UTC] (099b3252) style: clean up unused class names
 [2027-01-01 08:30:17 UTC] (ca10ebcc) style: adjust line breaks in components
+[2027-01-01 09:20:00 UTC] (f93085bc) fix: resolve CSS specificity conflict
