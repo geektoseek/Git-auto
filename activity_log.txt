@@ -5808,3 +5808,4 @@
 [2027-01-01 11:12:50 UTC] (0a84d0ea) chore: update CI pipeline notes
 [2027-01-01 12:35:08 UTC] (f3d4068e) style: improve code readability
 [2027-01-01 13:13:10 UTC] (0cce0faf) docs: clarify installation instructions
+[2027-01-01 13:13:10 UTC] (b1ab3eec) perf: cache static asset headers
