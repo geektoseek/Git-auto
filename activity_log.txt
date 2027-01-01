@@ -5786,3 +5786,4 @@
 [2026-12-31 11:05:39 UTC] (b8eefb45) docs: clarify installation instructions
 [2027-01-01 00:49:11 UTC] (56e2b091) perf: compress background assets
 [2027-01-01 00:49:11 UTC] (c8929e1e) feat: improve mobile navigation flow
+[2027-01-01 01:20:21 UTC] (e990bb7b) feat: improve mobile navigation flow
