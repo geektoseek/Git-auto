@@ -5784,3 +5784,4 @@
 [2026-12-31 09:52:52 UTC] (8aac5406) refactor: clean up legacy code
 [2026-12-31 11:05:39 UTC] (d86c270d) chore: update dependencies
 [2026-12-31 11:05:39 UTC] (b8eefb45) docs: clarify installation instructions
+[2027-01-01 00:49:11 UTC] (56e2b091) perf: compress background assets
