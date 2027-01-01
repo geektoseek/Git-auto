@@ -5802,3 +5802,4 @@
 [2027-01-01 07:40:11 UTC] (099b3252) style: clean up unused class names
 [2027-01-01 08:30:17 UTC] (ca10ebcc) style: adjust line breaks in components
 [2027-01-01 09:20:00 UTC] (f93085bc) fix: resolve CSS specificity conflict
+[2027-01-01 10:17:45 UTC] (e46e5dbb) refactor: move constants to config file
