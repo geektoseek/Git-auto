@@ -5821,3 +5821,4 @@
 [2027-01-01 16:35:10 UTC] (8be4545a) docs: improve component documentation
 [2027-01-02 00:08:56 UTC] (5b4fa0fd) docs: improve changelog entries
 [2027-01-02 00:08:56 UTC] (7dfb0d9d) style: clean up unused class names
+[2027-01-02 00:49:02 UTC] (5a134955) feat: improve mobile navigation flow
