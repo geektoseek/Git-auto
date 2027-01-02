@@ -5824,3 +5824,4 @@
 [2027-01-02 00:49:02 UTC] (5a134955) feat: improve mobile navigation flow
 [2027-01-02 00:49:02 UTC] (d248a2e8) chore: clean up build artifacts
 [2027-01-02 00:49:02 UTC] (d474748d) style: format code with consistent spacing
+[2027-01-02 01:09:50 UTC] (4ac9dbcc) docs: add project structure notes
