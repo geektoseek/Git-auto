@@ -5831,3 +5831,4 @@
 [2027-01-02 02:10:20 UTC] (9fe2537a) style: align table formatting in docs
 [2027-01-02 02:10:20 UTC] (8fae33ee) style: improve code readability
 [2027-01-02 02:42:37 UTC] (6779f185) chore: bump package version
+[2027-01-02 03:08:36 UTC] (7dd51d04) feat: improve hero section visuals
