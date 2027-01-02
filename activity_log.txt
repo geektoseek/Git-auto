@@ -5842,3 +5842,4 @@
 [2027-01-02 08:48:21 UTC] (4f355985) chore: refresh environment config
 [2027-01-02 08:48:21 UTC] (0b03c54d) chore: update .gitignore entries
 [2027-01-02 08:48:21 UTC] (b995fc19) style: format code with consistent spacing
+[2027-01-02 09:37:40 UTC] (e2e0b8ca) docs: clarify installation instructions
